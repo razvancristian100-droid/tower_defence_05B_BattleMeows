@@ -5,21 +5,21 @@
       [0, 250], [225, 250], [225, 675], [505, 675], [505, 425], [740, 425], [740, 255], [1024, 255]
     ],
     "viata_baza_initiala": 100,
-    "monede_initiale": 50
+    "monede_initiale": 60
   },
   "tipuri_inamici": [
     {
       "tip_id": "inamic_simplu",
       "nume": "Inamic Simplu",
-      "viata_max": 30.0,
-      "viteza_baza": 50.0,
+      "viata_max": 35.0,
+      "viteza_baza": 60.0,
       "recompensa": 10
     },
     {
       "tip_id": "inamic_rapid",
       "nume": "Inamic Rapid",
-      "viata_max": 20.0,
-      "viteza_baza": 100.0,
+      "viata_max": 25.0,
+      "viteza_baza": 105.0,
       "recompensa": 15
     }
   ],
@@ -28,28 +28,28 @@
       "tip_id": "turn_clasic",
       "tip_comportament": "direct",
       "cost": 30,
-      "raza": 150.0,
-      "cooldown": 1.0,
+      "raza": 160.0,
+      "cooldown": 0.9,
       "daune": 15.0,
       "upgrade": {
         "cost_upgrade": 40,
         "bonus_daune": 10.0,
-        "bonus_raza": 20.0
+        "bonus_raza": 25.0
       }
     },
     {
       "tip_id": "turn_gheata",
       "tip_comportament": "incetinire",
       "cost": 50,
-      "raza": 120.0,
-      "cooldown": 1.5,
-      "daune": 5.0,
+      "raza": 140.0,
+      "cooldown": 1.3,
+      "daune": 6.0,
       "factor_incetinire": 0.4,
-      "durata_incetinire": 2.0,
+      "durata_incetinire": 2.5,
       "upgrade": {
         "cost_upgrade": 60,
-        "bonus_daune": 5.0,
-        "bonus_raza": 15.0
+        "bonus_daune": 6.0,
+        "bonus_raza": 20.0
       }
     }
   ],
@@ -57,7 +57,7 @@
     {
       "numar_val": 1,
       "grupuri": [
-        {"tip_inamic": "inamic_simplu", "numar_inamici": 3, "interval_spawn": 1.5}
+        {"tip_inamic": "inamic_simplu", "numar_inamici": 4, "interval_spawn": 1.5}
       ]
     },
     {
@@ -65,6 +65,27 @@
       "grupuri": [
         {"tip_inamic": "inamic_simplu", "numar_inamici": 5, "interval_spawn": 1.2},
         {"tip_inamic": "inamic_rapid", "numar_inamici": 2, "interval_spawn": 1.0}
+      ]
+    },
+    {
+      "numar_val": 3,
+      "grupuri": [
+        {"tip_inamic": "inamic_rapid", "numar_inamici": 4, "interval_spawn": 1.0},
+        {"tip_inamic": "inamic_simplu", "numar_inamici": 6, "interval_spawn": 1.0}
+      ]
+    },
+    {
+      "numar_val": 4,
+      "grupuri": [
+        {"tip_inamic": "inamic_simplu", "numar_inamici": 6, "interval_spawn": 0.9},
+        {"tip_inamic": "inamic_rapid", "numar_inamici": 5, "interval_spawn": 0.85}
+      ]
+    },
+    {
+      "numar_val": 5,
+      "grupuri": [
+        {"tip_inamic": "inamic_simplu", "numar_inamici": 8, "interval_spawn": 0.8},
+        {"tip_inamic": "inamic_rapid", "numar_inamici": 7, "interval_spawn": 0.7}
       ]
     }
   ]
